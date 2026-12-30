@@ -66,4 +66,8 @@ One important lesson was understanding how relationships and field selection aff
 
 Watch the video walkthrough of the Power BI report, including the data preparation process, visualizations, and key business insights.
 
+
 [Watch Capstone 3 Video](https://www.loom.com/share/3754245c5d494e61996d3ef2e9a5f5e0)
+## Power BI Report
+
+[View the Interactive Power BI Report](https://app.powerbi.com/links/bGLqoPiNb0?ctid=bbce5c37-f181-4d0c-9310-7f877336e1cf&pbi_source=linkShare)
