@@ -16,7 +16,6 @@ This project analyzes EmporiUm's sales performance using Microsoft Power BI. The
 - Microsoft Power BI Desktop
 - Power Query
 - DAX
-- Microsoft Excel
 - Git and GitHub
 
 ## Data Preparation and Modeling
