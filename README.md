@@ -63,7 +63,8 @@ One important lesson was understanding how relationships and field selection aff
 - `Documentation/` — Supporting project documentation
 
 ## Presentation
+## Project Walkthrough
 
-**Power BI walkthrough video:** [Add Loom or recording link here]
+Watch the video walkthrough of the Power BI report, including the data preparation process, visualizations, and key business insights.
 
-**Power BI report:** [Add published report link here, if available]
+[Watch Capstone 3 Video](https://www.loom.com/share/3754245c5d494e61996d3ef2e9a5f5e0)
